@@ -6,7 +6,8 @@ This project is a command-line based MP3 Tag Reader and Editor developed in the 
 
 The application directly accesses and manipulates binary data in MP3 files without altering the actual audio content, ensuring safe and efficient metadata handling.
 
----
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/2e8a58f0-1a8a-40af-86d4-2b6e607320e4" />
+
 
 ## 🎯 Objective
 
